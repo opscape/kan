@@ -15,7 +15,7 @@ const COOKIE_PREFIX_KEY = "kan_cookie_prefix";
 // development with EXPO_PUBLIC_KAN_SERVER, e.g. http://localhost:3000.
 export const DEFAULT_SERVER =
   (process.env.EXPO_PUBLIC_KAN_SERVER as string | undefined) ??
-  "https://kan.bn";
+  "https://opscape.com";
 // The default server's; self-hosted servers report theirs from /sign-in-methods.
 const DEFAULT_COOKIE_PREFIX = "kan";
 const STORAGE_PREFIX = "kan";

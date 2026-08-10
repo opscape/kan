@@ -31,13 +31,13 @@ jobs:
           registry-url: "https://registry.npmjs.org"
 
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile --filter @kan.bn/mcp...
+        run: pnpm install --frozen-lockfile --filter @opscape.com/mcp...
 
       - name: Test and build
         working-directory: packages/mcp
         run: pnpm test && pnpm build
 
-      # The package version follows the Kan release tag, so @kan.bn/mcp@X matches Kan X.
+      # The package version follows the Kan release tag, so @opscape.com/mcp@X matches Kan X.
       # pnpm pack resolves catalog: versions; npm publish uses trusted publishing (no token).
       - name: Publish
         working-directory: packages/mcp
@@ -46,4 +46,4 @@ jobs:
         run: |
           npm version "${VERSION#v}" --no-git-tag-version
           pnpm pack
-          npm publish kan.bn-mcp-*.tgz --provenance --access public
+          npm publish opscape-mcp-*.tgz --provenance --access public

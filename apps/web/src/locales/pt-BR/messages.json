@@ -421,7 +421,7 @@
     "translation": "Teste gratuito de 14 dias, cancele quando quiser"
   },
   "4obmDr": {
-    "message": "404 - Page Not Found | kan.bn",
+    "message": "404 - Page Not Found | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -430,7 +430,7 @@
         12
       ]
     ],
-    "translation": "404 - Página Não Encontrada | kan.bn"
+    "translation": "404 - Página Não Encontrada | Opscape"
   },
   "_rn4RE": {
     "message": "A powerful, flexible kanban app that helps you organise work, track progress, and deliver results—all in one place.",
@@ -506,7 +506,7 @@
     "translation": "Ações"
   },
   "JEt3q7": {
-    "message": "Activate | kan.bn",
+    "message": "Activate | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -515,7 +515,7 @@
         46
       ]
     ],
-    "translation": "Ativar | kan.bn",
+    "translation": "Ativar | Opscape",
     "obsolete": true
   },
   "mkehy7": {
@@ -6126,7 +6126,7 @@
     "obsolete": true
   },
   "GbjlZL": {
-    "message": "Forgot password | kan.bn",
+    "message": "Forgot password | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -6135,7 +6135,7 @@
         58
       ]
     ],
-    "translation": "Esqueci a senha | kan.bn"
+    "translation": "Esqueci a senha | Opscape"
   },
   "UNMVei": {
     "message": "Forgot password?",
@@ -7287,7 +7287,7 @@
     "translation": "Entrar no workspace"
   },
   "A23Y7X": {
-    "message": "Join workspace | kan.bn",
+    "message": "Join workspace | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -7296,7 +7296,7 @@
         18
       ]
     ],
-    "translation": "Entrar no workspace | kan.bn"
+    "translation": "Entrar no workspace | Opscape"
   },
   "wM8xd8": {
     "message": "Junior",
@@ -7822,7 +7822,7 @@
     "translation": "Carregando..."
   },
   "N_bcWA": {
-    "message": "Login | kan.bn",
+    "message": "Login | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -7831,7 +7831,7 @@
         34
       ]
     ],
-    "translation": "Login | kan.bn"
+    "translation": "Login | Opscape"
   },
   "nOhz3x": {
     "message": "Logout",
@@ -10460,7 +10460,7 @@
     "translation": "Redefinir senha"
   },
   "S57AHL": {
-    "message": "Reset password | kan.bn",
+    "message": "Reset password | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -10469,7 +10469,7 @@
         79
       ]
     ],
-    "translation": "Redefinir senha | kan.bn"
+    "translation": "Redefinir senha | Opscape"
   },
   "e4hPSt": {
     "message": "Reset to role defaults",
@@ -11368,7 +11368,7 @@
     "translation": "Cadastrar"
   },
   "sUZo7y": {
-    "message": "Sign up | kan.bn",
+    "message": "Sign up | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -11381,7 +11381,7 @@
         49
       ]
     ],
-    "translation": "Cadastrar | kan.bn"
+    "translation": "Cadastrar | Opscape"
   },
   "WRkpB1": {
     "message": "Sign up disabled",
@@ -14843,7 +14843,7 @@
     "translation": "Você pode alterar isso depois nas configurações."
   },
   "aelko-": {
-    "message": "You can get a custom workspace URL, like <0>kan.bn/kan</0>, by going into your <1>workspace settings</1> and purchasing a pro workspace subscription. All subscriptions help fund the development of the project!",
+    "message": "You can get a custom workspace URL, like <0>Opscape/kan</0>, by going into your <1>workspace settings</1> and purchasing a pro workspace subscription. All subscriptions help fund the development of the project!",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -14852,11 +14852,11 @@
         67
       ]
     ],
-    "translation": "Você pode obter uma URL personalizada para o workspace, como <0>kan.bn/kan</0>, acessando as <1>configurações do workspace</1> e adquirindo uma assinatura pro do workspace. Todas as assinaturas ajudam a financiar o desenvolvimento do projeto!",
+    "translation": "Você pode obter uma URL personalizada para o workspace, como <0>Opscape/kan</0>, acessando as <1>configurações do workspace</1> e adquirindo uma assinatura pro do workspace. Todas as assinaturas ajudam a financiar o desenvolvimento do projeto!",
     "obsolete": true
   },
   "oRGf3Q": {
-    "message": "You can get a custom workspace URL, like <0>kan.bn/kan</0>, by going into your <1>workspace settings</1> and upgrading to a Team workspace subscription. All subscriptions help fund the development of the project!",
+    "message": "You can get a custom workspace URL, like <0>Opscape/kan</0>, by going into your <1>workspace settings</1> and upgrading to a Team workspace subscription. All subscriptions help fund the development of the project!",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -14865,7 +14865,7 @@
         67
       ]
     ],
-    "translation": "Você pode obter uma URL personalizada para o espaço de trabalho, como <0>kan.bn/kan</0>, acessando as <1>configurações do espaço de trabalho</1> e fazendo upgrade para uma assinatura de espaço de trabalho de Equipe. Todas as assinaturas ajudam a financiar o desenvolvimento do projeto!",
+    "translation": "Você pode obter uma URL personalizada para o espaço de trabalho, como <0>Opscape/kan</0>, acessando as <1>configurações do espaço de trabalho</1> e fazendo upgrade para uma assinatura de espaço de trabalho de Equipe. Todas as assinaturas ajudam a financiar o desenvolvimento do projeto!",
     "obsolete": true
   },
   "kSxwQL": {
@@ -15029,7 +15029,7 @@
     "translation": "Você ainda não é membro deste quadro. Peça a um administrador do quadro para adicionar você."
   },
   "2SePRT": {
-    "message": "You've been invited to join a workspace on kan.bn.",
+    "message": "You've been invited to join a workspace on Opscape.",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -15038,7 +15038,7 @@
         124
       ]
     ],
-    "translation": "Você foi convidado para entrar em um workspace no kan.bn."
+    "translation": "Você foi convidado para entrar em um workspace no Opscape."
   },
   "uOqaMC": {
     "message": "You've been invited to join a workspace.",

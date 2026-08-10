@@ -332,7 +332,7 @@
     "translation": "+ {overflowCount} tane daha"
   },
   "aelko-": {
-    "message": "<1>Çalışma alanı ayarlarınıza</1> gidip Pro çalışma alanı aboneliği satın alarak <0>kan.bn/kan</0> gibi özel bir çalışma alanı URL'si edinebilirsiniz. Tüm abonelikler projenin geliştirilmesine destek olur!",
+    "message": "<1>Çalışma alanı ayarlarınıza</1> gidip Pro çalışma alanı aboneliği satın alarak <0>Opscape/kan</0> gibi özel bir çalışma alanı URL'si edinebilirsiniz. Tüm abonelikler projenin geliştirilmesine destek olur!",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -341,7 +341,7 @@
         67
       ]
     ],
-    "translation": "<1>Çalışma alanı ayarlarınıza</1> gidip Pro çalışma alanı aboneliği satın alarak <0>kan.bn/kan</0> gibi özel bir çalışma alanı URL'si edinebilirsiniz. Tüm abonelikler projenin geliştirilmesine destek olur!",
+    "translation": "<1>Çalışma alanı ayarlarınıza</1> gidip Pro çalışma alanı aboneliği satın alarak <0>Opscape/kan</0> gibi özel bir çalışma alanı URL'si edinebilirsiniz. Tüm abonelikler projenin geliştirilmesine destek olur!",
     "obsolete": true
   },
   "be30i9": {
@@ -492,7 +492,7 @@
     "translation": "14 günlük ücretsiz deneme, istediğiniz zaman iptal edin"
   },
   "4obmDr": {
-    "message": "404 - Page Not Found | kan.bn",
+    "message": "404 - Page Not Found | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -501,7 +501,7 @@
         12
       ]
     ],
-    "translation": "404 - Sayfa Bulunamadı | kan.bn"
+    "translation": "404 - Sayfa Bulunamadı | Opscape"
   },
   "_rn4RE": {
     "message": "A powerful, flexible kanban app that helps you organise work, track progress, and deliver results—all in one place.",
@@ -633,7 +633,7 @@
     "translation": "İşlemler"
   },
   "JEt3q7": {
-    "message": "Activate | kan.bn",
+    "message": "Activate | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -642,7 +642,7 @@
         46
       ]
     ],
-    "translation": "Etkinleştir | kan.bn",
+    "translation": "Etkinleştir | Opscape",
     "obsolete": true
   },
   "mkehy7": {
@@ -6132,7 +6132,7 @@
     "obsolete": true
   },
   "GbjlZL": {
-    "message": "Forgot password | kan.bn",
+    "message": "Forgot password | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -6141,7 +6141,7 @@
         58
       ]
     ],
-    "translation": "Parolamı unuttum | kan.bn"
+    "translation": "Parolamı unuttum | Opscape"
   },
   "UNMVei": {
     "message": "Forgot password?",
@@ -7254,7 +7254,7 @@
     "translation": "Çalışma alanına katıl"
   },
   "A23Y7X": {
-    "message": "Join workspace | kan.bn",
+    "message": "Join workspace | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -7263,7 +7263,7 @@
         18
       ]
     ],
-    "translation": "Çalışma alanına katıl | kan.bn"
+    "translation": "Çalışma alanına katıl | Opscape"
   },
   "wM8xd8": {
     "message": "Junior",
@@ -7906,7 +7906,7 @@
     "translation": "Yükleniyor..."
   },
   "N_bcWA": {
-    "message": "Login | kan.bn",
+    "message": "Login | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -7915,7 +7915,7 @@
         34
       ]
     ],
-    "translation": "Giriş Yap | kan.bn"
+    "translation": "Giriş Yap | Opscape"
   },
   "nOhz3x": {
     "message": "Logout",
@@ -10665,7 +10665,7 @@
     "translation": "Parolayı sıfırla"
   },
   "S57AHL": {
-    "message": "Reset password | kan.bn",
+    "message": "Reset password | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -10674,7 +10674,7 @@
         79
       ]
     ],
-    "translation": "Parolayı sıfırla | kan.bn"
+    "translation": "Parolayı sıfırla | Opscape"
   },
   "e4hPSt": {
     "message": "Reset to role defaults",
@@ -11517,7 +11517,7 @@
     "translation": "Kayıt Ol"
   },
   "sUZo7y": {
-    "message": "Sign up | kan.bn",
+    "message": "Sign up | Opscape",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -11530,7 +11530,7 @@
         49
       ]
     ],
-    "translation": "Kayıt ol | kan.bn"
+    "translation": "Kayıt ol | Opscape"
   },
   "WRkpB1": {
     "message": "Sign up disabled",
@@ -14919,7 +14919,7 @@
     "translation": "Bunları daha sonra istediğiniz zaman ayarlardan değiştirebilirsiniz."
   },
   "oRGf3Q": {
-    "message": "You can get a custom workspace URL, like <0>kan.bn/kan</0>, by going into your <1>workspace settings</1> and upgrading to a Team workspace subscription. All subscriptions help fund the development of the project!",
+    "message": "You can get a custom workspace URL, like <0>Opscape/kan</0>, by going into your <1>workspace settings</1> and upgrading to a Team workspace subscription. All subscriptions help fund the development of the project!",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -14928,7 +14928,7 @@
         67
       ]
     ],
-    "translation": "<1>Çalışma alanı ayarlarınıza</1> gidip Team çalışma alanı aboneliğine geçerek <0>kan.bn/kan</0> gibi özel bir çalışma alanı URL'si edinebilirsiniz. Tüm abonelikler projenin geliştirilmesine destek olur!",
+    "translation": "<1>Çalışma alanı ayarlarınıza</1> gidip Team çalışma alanı aboneliğine geçerek <0>Opscape/kan</0> gibi özel bir çalışma alanı URL'si edinebilirsiniz. Tüm abonelikler projenin geliştirilmesine destek olur!",
     "obsolete": true
   },
   "kSxwQL": {
@@ -15066,7 +15066,7 @@
     "translation": "Henüz bu panonun üyesi değilsiniz. Pano yöneticisinden sizi eklemesini isteyin."
   },
   "2SePRT": {
-    "message": "You've been invited to join a workspace on kan.bn.",
+    "message": "You've been invited to join a workspace on Opscape.",
     "placeholders": {},
     "comments": [],
     "origin": [
@@ -15075,7 +15075,7 @@
         124
       ]
     ],
-    "translation": "kan.bn üzerinde bir çalışma alanına katılmaya davet edildiniz."
+    "translation": "Opscape üzerinde bir çalışma alanına katılmaya davet edildiniz."
   },
   "uOqaMC": {
     "message": "You've been invited to join a workspace.",

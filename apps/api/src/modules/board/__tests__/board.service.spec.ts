@@ -93,8 +93,8 @@ describe("BoardService.byId", () => {
     vi.spyOn(permissions, "canSeeMemberEmails").mockResolvedValue(false);
     const member = {
       publicId: "m1",
-      email: "jo@kan.bn",
-      user: { name: "Jo", email: "jo@kan.bn", image: null },
+      email: "jo@opscape.com",
+      user: { name: "Jo", email: "jo@opscape.com", image: null },
     };
     vi.spyOn(boardRepo, "getByPublicId").mockResolvedValue({
       workspace: { publicId: "ws", members: [member] },

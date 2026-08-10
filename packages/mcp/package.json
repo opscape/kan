@@ -1,5 +1,5 @@
 {
-  "name": "@kan.bn/mcp",
+  "name": "@opscape/mcp",
   "version": "0.1.0",
   "description": "MCP server for Kan — control workspaces, boards, lists, and cards via AI",
   "type": "module",
@@ -46,7 +46,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kanbn/kan.git",
+    "url": "git+https://github.com/opscape/kan.git",
     "directory": "packages/mcp"
   }
 }

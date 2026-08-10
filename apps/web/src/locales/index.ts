@@ -29,3 +29,15 @@ export const localeNames: Record<Locale, string> = {
   da: "Dansk",
   tr: "Türkçe",
 };
+
+export const localeLanguageTags: Record<Locale, string> = {
+  en: "en",
+  fr: "fr",
+  de: "de",
+  es: "es",
+  it: "it",
+  nl: "nl",
+  ru: "ru",
+  pl: "pl",
+  ptbr: "pt-BR",
+};

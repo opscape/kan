@@ -44,7 +44,7 @@ describe("UserTools", () => {
   it("passes the authenticated MCP user's id and args through to updateCurrentUser", async () => {
     mockUserService.update.mockResolvedValue({
       id: "user_1",
-      email: "henry@kan.bn",
+      email: "henry@opscape.com",
       name: "New",
       image: null,
       hasPassword: true,

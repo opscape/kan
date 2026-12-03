@@ -21,6 +21,11 @@ async function bootstrap() {
     logger: new NestPinoLogger(),
     rawBody: true,
   });
+  (
+    app.getHttpAdapter().getInstance() as {
+      set: (setting: string, val: unknown) => void;
+    }
+  ).set("etag", false);
   app.enableShutdownHooks(["SIGINT"]);
 
   app.enableCors({

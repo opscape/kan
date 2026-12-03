@@ -23,6 +23,7 @@ export const customFetch = async <T>(
   const baseUrl =
     config.baseUrl ?? env("NEXT_PUBLIC_API_BASE_URL") ?? "/api/v1";
   const response = await fetch(`${baseUrl}${url}`, {
+    cache: "no-store",
     ...options,
     headers: {
       ...options.headers,
